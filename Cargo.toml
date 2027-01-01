@@ -1,7 +1,7 @@
 # (c) Copyright 2019-2026 OLX
 [package]
 name = "dali"
-version = "2.7.5"
+version = "2.8.0"
 authors = ["Augusto César Dias <augusto.dias@olx.com>"]
 edition = "2021"
 
@@ -24,7 +24,7 @@ opentelemetry = [
 ]
 
 [dependencies]
-tokio = { version = "1.52.3", features = ["rt", "rt-multi-thread", "macros"] }
+tokio = { version = "1.52.3", features = ["rt", "rt-multi-thread", "macros", "net", "signal", "sync", "time"] }
 axum = { version = "0.8.9", features = ["tokio"] }
 tower = { version = "0.5.3", features = ["timeout"] }
 futures = "0.3.32"
